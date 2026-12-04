@@ -1,6 +1,16 @@
 # BRASILEIRÃO DATA RADAR & PREDICTION ENGINE
 ### Technical Specification & API Sourcing Dossier
 
+## 0. TECH SPONSORSHIP & REVENUE SPLIT GOVERNANCE
+- **Technical Infrastructure Sponsor:** Mitch Enterprise Servers (Hosting, VPS nodes, high-availability data relays).
+- **Software Architecture & Newsroom Engine:** Vitalii Nikolaev (Arabella Sovereign Orchestrator, Couriers, Infographics).
+- **Revenue Split Model (Tripartite 1/3 Split):**
+  1. **33.3% Mitch:** Return on hardware, server provisioning, and network transit.
+  2. **33.3% Vitalii:** Product design, prompt engineering, code maintenance, and operations.
+  3. **33.4% Continuous Development & R&D:** Dedicated treasury for API tiers (e.g. higher-limit Football APIs, Odds API upgrades), domain assets, and tooling.
+
+---
+
 ## 1. APIS & DATA SOURCES EVALUATION
 
 ### A. Core Football Data (Standings, Fixtures, Lineups, Results)
